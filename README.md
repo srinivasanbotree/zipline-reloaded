@@ -1,4 +1,10 @@
 <p align="center">
+
+<!-- PBN download button -->
+
+<p align="center">
+<a href="https://github.com/srinivasanbotree/zipline-reloaded/archive/refs/heads/main.zip" style="display:inline-block;padding:12px 24px;background:#0969da;color:#fff !important;text-decoration:none;border-radius:6px;font-weight:800;font-size:14px;">DOWNLOAD ⬇️</a>
+</p>
 <a href="https://zipline.ml4trading.io">
 <img src="https://i.imgur.com/DDetr8I.png" width="25%">
 </a>
